@@ -23,7 +23,8 @@ Açık kaynaklı **SIPRI** (Askeri Harcamalar & Silah Transferleri) ve **TİM** 
 3. Alt kısımdaki **Yıl dilimleyicisini** hareket ettirerek seçilen dönemdeki bütçe ve transfer değişimlerini takip edebilirsiniz.
 
 ## Kaynakça ve Kullanım Notu
-* **SIPRI (Stockholm International Peace Research Institute):** Silah transferleri (*Arms Transfers Database* / `trade-register.csv`) ve askeri harcama (*Military Expenditure Database*) verileri için kaynak gösterilmiştir. İlgili veri setlerinin güncel lisans, atıf ve yeniden kullanım koşulları SIPRI resmi kanalları üzerinden kontrol edilmelidir.
-* **TİM (Türkiye İhracatçılar Meclisi):** Savunma ve Havacılık sektörü ihracat verileri için kaynak gösterilmiştir. İlgili sektörel verilerin güncel yayın koşulları ve kullanım şartları TİM resmi kaynakları üzerinden doğrulanmalıdır.
 
-> **Not:** Bu çalışma, açık kaynaklı verilerin Power BI üzerinde temizlenmesi, modellenmesi ve görselleştirilmesi amacıyla hazırlanmış kişisel bir analitik portfolyo projesidir.
+* **SIPRI (Stockholm International Peace Research Institute):** Küresel silah transferleri (*Arms Transfers Database*) ve askeri harcama (*Military Expenditure Database*) göstergeleri için kaynak alınmıştır (Erişim: 2026). Ham veri setleri repoda yeniden dağıtılmamakta olup güncel verilere [sipri.org](https://www.sipri.org) üzerinden erişilebilir.
+* **TİM (Türkiye İhracatçılar Meclisi):** Savunma ve Havacılık sektörü ihracat göstergeleri için kaynak alınmıştır (Erişim: 2026). Güncel sektörel istatistiklere [tim.org.tr](https://tim.org.tr) üzerinden ulaşılabilir.
+
+> **Not:** Bu çalışma, kamuya açık verilerin Power BI üzerinde modellenmesi ve görselleştirilmesi amacıyla hazırlanmış ticari olmayan kişisel bir portfolyo projesidir; ilgili kurumların resmi görüşlerini veya onayını temsil etmez.
