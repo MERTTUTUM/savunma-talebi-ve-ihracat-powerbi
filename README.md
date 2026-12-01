@@ -1,6 +1,5 @@
 # Savunma Sanayii Talep, Kalan TIV İş Yükü ve İhracat Takibi (Power BI)
 
-<img width="973" height="566" alt="Çalışma1" src="https://github.com/user-attachments/assets/93cfba4b-e7c8-44b2-a80b-fb0ccbb6374a" /> <img width="977" height="470" alt="Veri Modeli" src="https://github.com/user-attachments/assets/5bfbe256-4bce-441e-93eb-11beb965d475" />
 | Rapor Arayüzü (Dashboard) | Veri Modeli (Star Schema) |
 | :---: | :---: |
 | ![Dashboard](Görseller/Çalısma1.png) | ![Veri Modeli](Görseller/veri-modeli.png) |
