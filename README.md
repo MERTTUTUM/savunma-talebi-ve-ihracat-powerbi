@@ -1,5 +1,10 @@
 # Savunma Sanayii Talep, Kalan TIV İş Yükü ve İhracat Takibi (Power BI)
 
+<img width="973" height="566" alt="Çalışma1" src="https://github.com/user-attachments/assets/93cfba4b-e7c8-44b2-a80b-fb0ccbb6374a" /> <img width="977" height="470" alt="Veri Modeli" src="https://github.com/user-attachments/assets/5bfbe256-4bce-441e-93eb-11beb965d475" />
+| Rapor Arayüzü (Dashboard) | Veri Modeli (Star Schema) |
+| :---: | :---: |
+| ![Dashboard](Görseller/Çalısma1.png) | ![Veri Modeli](Görseller/veri-modeli.png) |
+
 Açık kaynaklı **SIPRI** (Askeri Harcamalar & Silah Transferleri) ve **TİM** (Sektörel İhracat) verilerini tek ekranda birleştiren etkileşimli **Power BI** raporu. Çalışma; küresel savunma talep ve teslimat dengesini, kalan iş yükünü, askeri bütçe eğilimlerini ve Türkiye'nin savunma/havacılık ihracat performansını birlikte incelemek için hazırlanmıştır.
 
 ## Rapor Neyi Anlatır?
@@ -28,3 +33,4 @@ Açık kaynaklı **SIPRI** (Askeri Harcamalar & Silah Transferleri) ve **TİM** 
 * **TİM (Türkiye İhracatçılar Meclisi):** Savunma ve Havacılık sektörü ihracat göstergeleri için kaynak alınmıştır (Erişim: 2026). Güncel sektörel istatistiklere [tim.org.tr](https://tim.org.tr) üzerinden ulaşılabilir.
 
 > **Not:** Bu çalışma, kamuya açık verilerin Power BI üzerinde modellenmesi ve görselleştirilmesi amacıyla hazırlanmış ticari olmayan kişisel bir portfolyo projesidir; ilgili kurumların resmi görüşlerini veya onayını temsil etmez.
+
