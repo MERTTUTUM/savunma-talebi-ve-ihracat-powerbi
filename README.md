@@ -2,7 +2,7 @@
 
 | Rapor Arayüzü (Dashboard) | Veri Modeli (Star Schema) |
 | :---: | :---: |
-| ![Dashboard](Görseller/Çalısma1.png) | ![Veri Modeli](Görseller/veri-modeli.png) |
+| ![Dashboard](Görseller/%C3%87al%C4%B1%C5%9Fma1.png) | ![Veri Modeli](Görseller/Veri%20Modeli.png) |
 
 Açık kaynaklı **SIPRI** (Askeri Harcamalar & Silah Transferleri) ve **TİM** (Sektörel İhracat) verilerini tek ekranda birleştiren etkileşimli **Power BI** raporu. Çalışma; küresel savunma talep ve teslimat dengesini, kalan iş yükünü, askeri bütçe eğilimlerini ve Türkiye'nin savunma/havacılık ihracat performansını birlikte incelemek için hazırlanmıştır.
 
